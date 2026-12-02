@@ -1,91 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>Welcome to my website!</title>
-	<link type="text/css" rel="stylesheet" href="style.css">
-	<link href="https://fonts.googleapis.com/css?family=Noto+Sans|Roboto+Mono&display=swap" rel="stylesheet">
+	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Suchan Lee</title>
+	<meta name="description" content="Suchan Lee — AI undergraduate at Sejong University. Computer vision, LLM/RAG, and game AI.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+	<link type="text/css" rel="stylesheet" href="style.css">
 </head>
 <body>
-	<div class="container">
-		<div class="intro">
-			<!-- you can replace with your own profile picture -->
-			<!-- or use random portrait image here: https://source.unsplash.com/100x100/?portrait -->
-			<img class="profile-picture" src="images/profile.jpg" />
+	<main class="container">
+		<header class="intro">
+			<img class="profile-picture" src="images/profile.jpg" alt="Portrait of Suchan Lee">
 			<h1>Suchan Lee</h1>
-			<h3>Web, AI Developer & Cat lover at My Company</h3>
-			<p>'Be positive, be strong, be easy!'</p>
-		</div>
-		<hr/>
-		<div class="about-grid">
-			<div class="i-am">
-				<h3>I am</h3>
-				<ul class="about-list">
-					<li>An engineer💻 </li>
-					<li>A reader 📖 </li>
-					<li>A gamer🎮 </li>
-				</ul>
-			</div>
-			<div class="i-like">
-				<h3>I like to</h3>
-				<ul class="about-list">
-					<li>Meet new people💫</li>
-					<li>Watch movies🎬</li>
-					<li>Work out🏋️</li>
-					<li>Hang out with my cat🐱 </li>
-				</ul>
-			</div>
-		</div>
-		<hr/>
-		<div class="projects-heading">
-			<h3>My lover💕, Dodo🐱 🐈  and my IG.
-			</h3>
-			<div class="projects-grid">
-				<!-- you can replace with your own projects images -->
-				<!-- or use random image here: https://source.unsplash.com/random/300x300/?img=1 -->
-				<img class="project-image" src="images/KakaoTalk_20240326_200653172.jpg"/>
-				<img class="project-image" src="images/KakaoTalk_20240326_200653172_01.jpg"/>
-				<img class="project-image" src="images/KakaoTalk_20240326_200653172_02.jpg"/>
-				<img class="project-image" src="images/KakaoTalk_20240326_200653172_03.jpg"/>
-				<img class="project-image" src="images/KakaoTalk_20240326_200653172_04.jpg"/>
-				<img class="project-image" src="images/KakaoTalk_20240326_204508625.jpg"/>
-			</div>
-		</div>
-		<hr/>
-		<div class="links-and-contact">
-			<h1>
-				If you want to see my cat more,
-			</h1>
-			<div class="links">
-				<h3>Links</h3>
-				<ul class="links-list">
-					<li>
-						<a href="https://github.com/">Github</a>
-					</li>
-					<li>
-						<a href="https://instagram.com/">Instagram</a>
-					</li>
-					<li>
-						<a href="https://linkedin.com">Linkedin</a>
-					</li>
-				</ul>
-			</div>
+			<p class="tagline">AI undergraduate at Sejong University, Seoul</p>
+		</header>
 
-			<div>
-				<form action="#">
-					<label for="email">
-						Email: <input type="email" id="email" placeholder="Enter your email" /> 
-					</label>
-					<label for="message">
-						Message: <textarea id="message">Your Message</textarea>
-					</label>
-					<input type="submit" class="submit-button-wrapper " valid="Send Message" />
-				</form>
-			</div>
-		</div>
-		<div class="map">
-			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.138268457878!2d127.07144581539984!3d37.551806032728976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca4d0720eecc1%3A0x1a7ad975c6b5e4eb!2sSejong%20University!5e0!3m2!1sen!2skr!4v1678864186760!5m2!1sen!2skr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-		</div>
-	</div>
+		<section>
+			<h2>About</h2>
+			<p>
+				I study artificial intelligence, with a focus on computer vision and language models.
+				I like problems where the input is imperfect — occluded faces, low light, noisy
+				signals — and systems that stay reliable when conditions get worse.
+			</p>
+			<p>
+				Alongside vision work, I build with large language models: retrieval-augmented
+				assistants, agents that play and reason, and the evaluation needed to trust them.
+			</p>
+		</section>
+
+		<section>
+			<h2>Interests</h2>
+			<ul class="plain-list">
+				<li>Computer vision — driver monitoring, pose and gaze estimation, IR imaging</li>
+				<li>LLM and RAG — retrieval quality, agent behavior, evaluation</li>
+				<li>Game AI — search, decision making, playtesting agents</li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>Selected work</h2>
+			<article class="work">
+				<div class="work-head">
+					<h3>OcclusionGateNet</h3>
+					<span class="work-meta">2026 · capstone team project</span>
+				</div>
+				<p class="award">Excellence Award (우수상), Sejong University Creative Design Competition</p>
+				<p>
+					An IR-based driver monitoring system that keeps working when a driver's face is
+					covered by sunglasses, a mask or a hand, or the cabin is dark. The system restores
+					occluded facial landmarks and then fuses face and pose cues according to how much
+					of each region is actually visible.
+				</p>
+				<p>
+					I worked on the pose side: upper-body and head pose estimation from IR input, and
+					the confidence-based fusion that decides how much weight face evidence should keep
+					when it degrades.
+				</p>
+				<p class="work-link"><a href="https://github.com/yg2127/OcclusionGateNet">github.com/yg2127/OcclusionGateNet</a></p>
+			</article>
+		</section>
+
+		<section>
+			<h2>Links</h2>
+			<ul class="plain-list links">
+				<li><a href="https://github.com/Afirstclass">GitHub</a></li>
+			</ul>
+		</section>
+
+		<footer>
+			<p>Last updated December 2026</p>
+		</footer>
+	</main>
 </body>
 </html>
